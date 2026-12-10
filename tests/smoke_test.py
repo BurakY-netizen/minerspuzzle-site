@@ -29,7 +29,7 @@ from html.parser import HTMLParser
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ZORUNLU = ["index.html", "privacy.html", "support.html"]
 # App Store Connect'teki uygulama adi (CLAUDE.md). Sitede farkli yaziliyorsa uyari.
-MAGAZA_ADI = "Miner's Puzzle"
+MAGAZA_ADI = "Miners Puzzle"  # kesme isareti yok (10 Aralik 2026 karari)
 REKLAM_SDK = ["applovin", "admob", "google analytics", "gtag(", "facebook pixel",
               "firebase", "unity ads", "ironsource"]
 BOS_ETIKETLER = {"meta", "link", "br", "img", "hr", "input", "source", "wbr"}
