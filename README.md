@@ -1,4 +1,4 @@
-# Miner's Puzzle
+# Miners Puzzle
 
 iOS bulmaca ve idle maden oyunu.
 
