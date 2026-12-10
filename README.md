@@ -7,3 +7,7 @@ App Store bu iki adresi zorunlu tutuyor. Oyunun kaynak kodu burada değildir.
 
 - Gizlilik politikası: `privacy.html`
 - Destek: `support.html`
+
+## Tasarım kuralları
+
+Şirketin 25 maddelik "yapay zeka işi gibi görünmeyen tasarım" listesi bu sayfalarda da geçerli. Liste ve uyarlaması oyun deposunda: `minepuzzle/docs/tasarim-kurallari.md`. Sayfalarda yapılan her değişiklik teslimden önce 25 maddeyle kontrol edilir.
