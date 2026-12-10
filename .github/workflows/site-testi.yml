@@ -1,0 +1,28 @@
+# Site duman testi. App Store'un zorunlu tuttugu gizlilik ve destek
+# sayfalari kirilmasin diye her push'ta ve her gun calisir.
+name: Site testi
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 4 * * *"   # her gun 04:00 UTC (07:00 TR)
+
+jobs:
+  dosyalar:
+    name: Sayfalar (depodaki dosyalar)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tests/smoke_test.py
+
+  canli:
+    name: Yayindaki site
+    # Push'ta degil: yayina alma birkac dakika surer, gunluk ve elle calisir.
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      # Adres farkliysa: Settings > Secrets and variables > Actions > Variables > SITE_URL
+      - run: python3 tests/smoke_test.py --canli "${{ vars.SITE_URL || 'https://buraky-netizen.github.io/minerspuzzle-site' }}"
