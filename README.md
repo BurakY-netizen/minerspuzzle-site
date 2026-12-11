@@ -1,4 +1,4 @@
-# Miner's Puzzle
+# Miners Puzzle
 
 iOS bulmaca ve idle maden oyunu.
 
@@ -14,7 +14,7 @@ App Store bu iki adresi zorunlu tutuyor. Oyunun kaynak kodu burada değildir.
 
 ## Şirket Kuralları (10 Aralık 2026, Burak)
 
-* Oyunun adı her yerde "Miners Puzzle" (kesme işaretsiz). Sayfalardaki "Mine Puzzle" yazıları Burak'ın testleri bitince düzeltilecek
+* Oyunun adı her yerde "Miners Puzzle" (kesme işaretsiz). Sayfalardaki eski "Mine Puzzle" yazıları 11 Aralık 2026'da düzeltildi
 * Sayfa metinlerinin son dil kontrolünü ChatGPT yapar, yayına giden metin ChatGPT'nin verdiği sürüm
 * Burak'ın verdiği örnekler yönü gösterir, birebir alınmaz. Daha iyi bir seçenek varsa o kullanılır
 * Başlıklarda her kelime büyük harfle başlar, bağlaçlar küçük kalır
